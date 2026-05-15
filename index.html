@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Animalitos | Veterinaria 24 Horas en Villavicencio, Meta</title>
+
+    <!-- ══ SEO BÁSICO ══ -->
+    <meta name="description" content="Clínica Veterinaria Animalitos en Villavicencio, Meta. Urgencias, consultas, laboratorio y estética canina las 24 horas, los 7 días de la semana. Calle 31 #16a-04. Tel: 311 4998255."/>
+    <meta name="keywords" content="veterinaria 24 horas Villavicencio, clínica veterinaria Villavicencio, urgencias veterinarias Meta, veterinario Villavicencio, Animalitos veterinaria"/>
+    <meta name="robots" content="index, follow"/>
+    <meta name="author" content="Clínica Veterinaria Animalitos"/>
+    <link rel="canonical" href="https://veterinariaanimalitos.com.co/"/>
+
+    <!-- ══ OPEN GRAPH ══ -->
+    <meta property="og:type" content="business.business"/>
+    <meta property="og:title" content="Animalitos | Veterinaria 24 Horas en Villavicencio"/>
+    <meta property="og:description" content="Atención veterinaria ininterrumpida en Villavicencio, Meta. Urgencias, cirugías, laboratorio y más."/>
+    <meta property="og:url" content="https://veterinariaanimalitos.com.co/"/>
+    <meta property="og:image" content="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&q=80&w=1200"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta property="og:locale" content="es_CO"/>
+    <meta property="og:site_name" content="Clínica Veterinaria Animalitos"/>
+    <meta property="business:contact_data:street_address" content="Calle 31 #16a-04, La Ceiba"/>
+    <meta property="business:contact_data:locality" content="Villavicencio"/>
+    <meta property="business:contact_data:region" content="Meta"/>
+    <meta property="business:contact_data:country_name" content="Colombia"/>
+    <meta property="business:contact_data:phone_number" content="+573114998255"/>
+
+    <!-- ══ TWITTER CARD ══ -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Animalitos | Veterinaria 24 Horas en Villavicencio"/>
+    <meta name="twitter:description" content="Urgencias veterinarias 24/7 en Villavicencio, Meta. Siempre disponibles para tu mascota."/>
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&q=80&w=1200"/>
+
+    <!-- ══ SCHEMA.ORG ══ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VeterinaryCare",
+      "name": "Clínica Veterinaria Animalitos",
+      "description": "Clínica veterinaria 24 horas en Villavicencio, Meta.",
+      "url": "https://veterinariaanimalitos.com.co/",
+      "telephone": "+573114998255",
+      "email": "veterinariaanimalitos2017@gmail.com",
+      "image": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&q=80&w=1200",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle 31 #16a-04, Barrio La Ceiba",
+        "addressLocality": "Villavicencio",
+        "addressRegion": "Meta",
+        "addressCountry": "CO"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 4.1333, "longitude": -73.6267 },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "00:00", "closes": "23:59"
+      },
+      "sameAs": ["https://www.facebook.com/Veterinariaanimalitos1/"],
+      "hasMap": "https://maps.google.com/?q=Calle+31+16a-04+Villavicencio+Meta+Colombia"
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "primary":      "#0c6780",
+              "primary-dark": "#084f63",
+              "secondary":    "#f39c12",
+              "teal":         "#14b8a6",
+              "surface":      "#f0f9ff",
+            },
+            fontFamily: {
+              sans:     ['Nunito', 'sans-serif'],
+              headline: ['Montserrat', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+
+        /* ── Fondo hero degradado suave ── */
+        .hero-bg {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 45%, #fef9c3 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(12,103,128,0.09) 0%, transparent 70%);
+            top: -120px; right: -80px;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            width: 380px; height: 380px;
+            background: radial-gradient(circle, rgba(243,156,18,0.10) 0%, transparent 70%);
+            bottom: -100px; left: -60px;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        /* ── Botones con gradiente ── */
+        .btn-urgencia {
+            background: linear-gradient(135deg, #ef4444, #f97316);
+            box-shadow: 0 4px 18px rgba(239,68,68,0.38);
+            transition: all 0.3s ease;
+        }
+        .btn-urgencia:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 28px rgba(239,68,68,0.48);
+        }
+        .btn-cita {
+            background: linear-gradient(135deg, #0c6780, #14b8a6);
+            box-shadow: 0 4px 18px rgba(12,103,128,0.32);
+            transition: all 0.3s ease;
+            color: white;
+        }
+        .btn-cita:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 28px rgba(12,103,128,0.42);
+        }
+        .btn-maps {
+            background: linear-gradient(135deg, #1e293b, #0c6780);
+            box-shadow: 0 4px 15px rgba(12,103,128,0.28);
+            transition: all 0.3s ease;
+        }
+        .btn-maps:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 22px rgba(12,103,128,0.38);
+        }
+
+        /* ── Tarjetas servicios ── */
+        .service-card {
+            transition: all 0.3s ease;
+            border: 2px solid #f1f5f9;
+            background: white;
+        }
+        .service-card:hover {
+            transform: translateY(-7px);
+            border-color: transparent;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.09);
+        }
+        .service-card .icon-wrap {
+            width: 60px; height: 60px;
+            border-radius: 18px;
+            display: flex; align-items: center; justify-content: center;
+            margin-bottom: 1rem;
+            transition: transform 0.3s ease;
+        }
+        .service-card:hover .icon-wrap { transform: scale(1.12) rotate(-4deg); }
+
+        /* ── Badge flotante ── */
+        .hero-badge {
+            position: absolute;
+            bottom: -1rem; left: 0.75rem;
+            animation: float 3.2s ease-in-out infinite;
+        }
+        @media (min-width: 768px) {
+            .hero-badge { bottom: -1.5rem; left: -1.5rem; }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50%       { transform: translateY(-7px); }
+        }
+
+        /* ── Menú móvil ── */
+        #mobile-menu {
+            max-height: 0; overflow: hidden;
+            transition: max-height 0.35s ease, opacity 0.3s ease;
+            opacity: 0;
+        }
+        #mobile-menu.open { max-height: 430px; opacity: 1; }
+
+        /* ── Hamburguesa ── */
+        .hamburger span {
+            display: block; width: 22px; height: 2px;
+            background: #0c6780; border-radius: 2px;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .hamburger.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+        .hamburger.active span:nth-child(2) { opacity: 0; }
+        .hamburger.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+        /* ── Foco accesibilidad ── */
+        :focus-visible {
+            outline: 3px solid #f39c12;
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        /* ── Skip link ── */
+        .skip-link {
+            position: absolute; top: -100%; left: 1rem;
+            background: #0c6780; color: white;
+            padding: 0.5rem 1rem; border-radius: 0 0 8px 8px;
+            font-weight: bold; z-index: 9999;
+            transition: top 0.2s;
+        }
+        .skip-link:focus { top: 0; }
+
+        /* ── Testimonios glass ── */
+        .testimonio {
+            background: rgba(255,255,255,0.12);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+        .testimonio:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.18);
+        }
+        .stars { color: #fbbf24; }
+
+        /* ── Stat cards ── */
+        .stat-card {
+            background: linear-gradient(135deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+            border: 1px solid rgba(255,255,255,0.22);
+            border-radius: 1.25rem;
+        }
+
+        /* ── Mapa ── */
+        .map-container { height: 280px; }
+        @media (min-width: 768px) { .map-container { height: 100%; min-height: 480px; } }
+
+        /* ── Animaciones entrada ── */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(22px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .fade-up   { animation: fadeUp 0.6s ease both; }
+        .fade-up-2 { animation: fadeUp 0.6s 0.15s ease both; }
+        .fade-up-3 { animation: fadeUp 0.6s 0.3s ease both; }
+
+        /* ── Navbar scroll ── */
+        .nav-scrolled { box-shadow: 0 2px 24px rgba(0,0,0,0.07); }
+    </style>
+</head>
+
+<body class="text-slate-800 antialiased" style="background:#f0f9ff;">
+
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 transition-shadow duration-300" aria-label="Navegación principal">
+        <div class="flex justify-between items-center max-w-7xl mx-auto px-4 md:px-6 h-16 md:h-20">
+
+            <a href="#" class="flex items-center gap-2.5" aria-label="Animalitos - Ir al inicio">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#0c6780,#14b8a6)">
+                    <span class="material-symbols-outlined text-white text-xl" aria-hidden="true">pets</span>
+                </div>
+                <div class="leading-none">
+                    <span class="font-headline font-black text-lg block tracking-tight text-slate-900">ANIMALITOS</span>
+                    <span class="text-[10px] uppercase tracking-widest text-emerald-500 font-bold flex items-center gap-1" aria-label="Abierto 24 horas">
+                        <span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true"></span>
+                        Abierto 24h
+                    </span>
+                </div>
+            </a>
+
+            <div class="hidden md:flex gap-8 font-bold text-sm text-slate-600" role="menubar" aria-label="Menú de secciones">
+                <a href="#servicios"   class="hover:text-primary transition-colors" role="menuitem">Servicios</a>
+                <a href="#testimonios" class="hover:text-primary transition-colors" role="menuitem">Clientes</a>
+                <a href="#ubicacion"   class="hover:text-primary transition-colors" role="menuitem">Ubicación</a>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <button onclick="contactarWhatsApp('Urgencia')"
+                    class="btn-urgencia text-white px-3 md:px-5 py-2 rounded-full text-xs md:text-sm font-bold flex items-center gap-1"
+                    aria-label="Contactar urgencias veterinarias vía WhatsApp 24 horas">
+                    <span class="material-symbols-outlined text-sm" aria-hidden="true">emergency</span>
+                    <span class="hidden sm:inline">Urgencia 24/7</span>
+                    <span class="sm:hidden">Urgencias</span>
+                </button>
+                <button id="menu-toggle"
+                    class="hamburger md:hidden flex flex-col gap-1.5 p-2 rounded-xl hover:bg-slate-100 transition-colors"
+                    aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú móvil -->
+        <div id="mobile-menu" role="menu" aria-label="Menú móvil">
+            <div class="flex flex-col px-4 pb-5 pt-2 gap-1 border-t border-slate-100 bg-white">
+                <a href="#servicios"   role="menuitem" onclick="cerrarMenu()" class="py-3 px-4 rounded-xl hover:bg-sky-50 hover:text-primary font-bold transition-colors">🏥 Servicios</a>
+                <a href="#testimonios" role="menuitem" onclick="cerrarMenu()" class="py-3 px-4 rounded-xl hover:bg-sky-50 hover:text-primary font-bold transition-colors">💬 Clientes</a>
+                <a href="#ubicacion"   role="menuitem" onclick="cerrarMenu()" class="py-3 px-4 rounded-xl hover:bg-sky-50 hover:text-primary font-bold transition-colors">📍 Ubicación y Horarios</a>
+                <button onclick="contactarWhatsApp('Cita'); cerrarMenu();"
+                    class="mt-2 w-full btn-cita py-3 rounded-xl font-bold text-sm"
+                    aria-label="Agendar consulta médica vía WhatsApp">
+                    📅 Agendar Consulta
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="contenido-principal">
+
+        <!-- ══ HERO ══ -->
+        <header class="hero-bg pt-24 md:pt-36 pb-20 md:pb-28 px-4 md:px-6">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-16 relative z-10">
+
+                <div class="flex-1 text-center md:text-left">
+                    <span class="inline-flex items-center gap-2 bg-red-50 border border-red-200 text-red-600 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-5 fade-up">
+                        <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse" aria-hidden="true"></span>
+                        Servicio Médico 24/7
+                    </span>
+                    <h1 class="font-headline text-4xl md:text-6xl font-black text-slate-900 mb-5 leading-tight fade-up-2">
+                        Salud para tus mascotas
+                        <span class="block" style="background:linear-gradient(90deg,#0c6780,#14b8a6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">
+                            a cualquier hora.
+                        </span>
+                    </h1>
+                    <p class="text-base md:text-lg text-slate-600 mb-8 max-w-lg mx-auto md:mx-0 fade-up-3">
+                        Clínica Veterinaria Animalitos en Villavicencio. No importa si es de día o de madrugada, nuestro equipo de expertos está listo para atender a tu compañero de vida.
+                    </p>
+                    <div class="flex flex-col sm:flex-row flex-wrap justify-center md:justify-start gap-3 fade-up-3">
+                        <button onclick="contactarWhatsApp('Urgencia')"
+                            class="btn-urgencia text-white px-7 py-3.5 rounded-2xl font-black flex items-center justify-center gap-2 text-base"
+                            aria-label="Contactar urgencias veterinarias vía WhatsApp">
+                            <span class="material-symbols-outlined" aria-hidden="true">emergency</span>
+                            Contactar Urgencias
+                        </button>
+                        <button onclick="contactarWhatsApp('Cita')"
+                            class="btn-cita px-7 py-3.5 rounded-2xl font-black flex items-center justify-center gap-2 text-base"
+                            aria-label="Agendar consulta médica vía WhatsApp">
+                            <span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>
+                            Agendar Consulta
+                        </button>
+                    </div>
+
+                    <!-- Mini stats -->
+                    <div class="flex flex-wrap justify-center md:justify-start gap-3 mt-8">
+                        <div class="flex items-center gap-2 bg-white rounded-xl px-4 py-2.5 shadow-sm border border-slate-100">
+                            <span class="text-xl font-black text-primary">24h</span>
+                            <span class="text-xs text-slate-500 leading-tight">Atención<br>continua</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white rounded-xl px-4 py-2.5 shadow-sm border border-slate-100">
+                            <span class="text-xl font-black" style="color:#14b8a6">7 días</span>
+                            <span class="text-xs text-slate-500 leading-tight">A la<br>semana</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white rounded-xl px-4 py-2.5 shadow-sm border border-slate-100">
+                            <span class="text-xl font-black text-secondary">★ 4.6</span>
+                            <span class="text-xs text-slate-500 leading-tight">Rating<br>Google</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen -->
+                <div class="flex-1 relative mt-6 md:mt-0 w-full max-w-lg mx-auto md:mx-0">
+                    <div class="absolute inset-0 rounded-[2rem]" style="background:linear-gradient(135deg,#0c6780,#14b8a6);opacity:0.12;transform:rotate(-2deg) scale(1.03);border-radius:2rem;" aria-hidden="true"></div>
+                    <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&q=80&w=800"
+                        alt="Veterinario profesional atendiendo una mascota en Clínica Animalitos, Villavicencio"
+                        class="rounded-[2rem] shadow-2xl w-full relative z-10"
+                        loading="eager" width="800" height="600">
+                    <!-- Badge principal -->
+                    <div class="hero-badge z-20 bg-white px-3 py-2 md:p-4 rounded-xl shadow-xl border-l-4 border-red-500 flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#ef4444,#f97316)">
+                            <span class="material-symbols-outlined text-white text-base" aria-hidden="true">health_and_safety</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-xs md:text-sm leading-none">Atención Médica 24h</p>
+                            <p class="text-[10px] text-slate-500">Siempre Disponibles</p>
+                        </div>
+                    </div>
+                    <!-- Badge superior -->
+                    <div class="absolute top-4 right-4 z-20 bg-white px-3 py-2 rounded-xl shadow-lg border-l-4 flex items-center gap-1.5" style="border-left-color:#14b8a6">
+                        <span class="material-symbols-outlined text-base" style="color:#14b8a6" aria-hidden="true">verified</span>
+                        <span class="text-xs font-bold text-slate-700">Médicos Expertos</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Onda blanca -->
+        <div aria-hidden="true" style="margin-top:-2px;">
+            <svg viewBox="0 0 1440 56" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="display:block;height:56px;width:100%;">
+                <path d="M0,28 C360,56 1080,0 1440,28 L1440,56 L0,56 Z" fill="white"/>
+            </svg>
+        </div>
+
+        <!-- ══ SERVICIOS ══ -->
+        <section id="servicios" class="py-14 md:py-24 bg-white px-4 md:px-6" aria-labelledby="titulo-servicios">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-10 md:mb-14">
+                    <span class="inline-block bg-blue-50 text-primary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-3">Lo que ofrecemos</span>
+                    <h2 id="titulo-servicios" class="font-headline text-2xl md:text-4xl font-black text-slate-900 mb-3">Servicios Profesionales Continuos</h2>
+                    <p class="text-slate-500 max-w-xl mx-auto text-sm md:text-base">Equipados con la mejor tecnología para resolver cualquier eventualidad médica, a toda hora.</p>
+                </div>
+
+                <ul class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 list-none p-0" role="list" aria-label="Lista de servicios veterinarios">
+                    <li class="service-card p-5 md:p-7 rounded-2xl">
+                        <div class="icon-wrap" style="background:linear-gradient(135deg,#fef2f2,#fee2e2)">
+                            <span class="material-symbols-outlined text-red-500 text-3xl" aria-hidden="true">emergency</span>
+                        </div>
+                        <h3 class="font-black text-base md:text-lg mb-1.5 text-slate-900">Urgencias 24h</h3>
+                        <p class="text-xs md:text-sm text-slate-500">Atención crítica inmediata con médicos veterinarios de turno.</p>
+                        <span class="inline-block mt-3 text-xs font-bold text-red-600 bg-red-50 px-2.5 py-0.5 rounded-full">Siempre disponible</span>
+                    </li>
+                    <li class="service-card p-5 md:p-7 rounded-2xl">
+                        <div class="icon-wrap" style="background:linear-gradient(135deg,#eff6ff,#dbeafe)">
+                            <span class="material-symbols-outlined text-blue-500 text-3xl" aria-hidden="true">biotech</span>
+                        </div>
+                        <h3 class="font-black text-base md:text-lg mb-1.5 text-slate-900">Laboratorio Clínico</h3>
+                        <p class="text-xs md:text-sm text-slate-500">Exámenes y resultados rápidos para diagnósticos en crisis.</p>
+                        <span class="inline-block mt-3 text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-0.5 rounded-full">Resultados rápidos</span>
+                    </li>
+                    <li class="service-card p-5 md:p-7 rounded-2xl">
+                        <div class="icon-wrap" style="background:linear-gradient(135deg,#f0fdf4,#dcfce7)">
+                            <span class="material-symbols-outlined text-emerald-500 text-3xl" aria-hidden="true">vaccines</span>
+                        </div>
+                        <h3 class="font-black text-base md:text-lg mb-1.5 text-slate-900">Medicina Preventiva</h3>
+                        <p class="text-xs md:text-sm text-slate-500">Vacunaciones, desparasitaciones y control de desarrollo.</p>
+                        <span class="inline-block mt-3 text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full">Protege a tu mascota</span>
+                    </li>
+                    <li class="service-card p-5 md:p-7 rounded-2xl">
+                        <div class="icon-wrap" style="background:linear-gradient(135deg,#fffbeb,#fef3c7)">
+                            <span class="material-symbols-outlined text-amber-500 text-3xl" aria-hidden="true">content_cut</span>
+                        </div>
+                        <h3 class="font-black text-base md:text-lg mb-1.5 text-slate-900">Estética Canina</h3>
+                        <p class="text-xs md:text-sm text-slate-500">Peluquería especializada y baños medicados en horarios comerciales.</p>
+                        <span class="inline-block mt-3 text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-full">Horario comercial</span>
+                    </li>
+                </ul>
+
+                <!-- Banner CTA -->
+                <div class="mt-10 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-5" style="background:linear-gradient(135deg,#0c6780,#14b8a6)">
+                    <div class="text-white text-center md:text-left">
+                        <p class="font-headline font-black text-lg md:text-2xl">¿Tu mascota necesita atención ahora?</p>
+                        <p class="text-white/80 text-sm mt-1">Nuestro equipo médico está disponible en este momento.</p>
+                    </div>
+                    <button onclick="contactarWhatsApp('Urgencia')"
+                        class="flex-shrink-0 bg-white text-primary font-black px-7 py-3 rounded-xl shadow-lg hover:bg-yellow-50 transition-colors text-sm flex items-center gap-2"
+                        aria-label="Contactar urgencias ahora por WhatsApp">
+                        <span class="material-symbols-outlined text-red-500 text-base" aria-hidden="true">emergency</span>
+                        Contactar Ahora
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Onda hacia sección oscura -->
+        <div aria-hidden="true" style="margin-bottom:-2px;">
+            <svg viewBox="0 0 1440 56" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="display:block;height:56px;width:100%;">
+                <path d="M0,28 C360,0 1080,56 1440,28 L1440,0 L0,0 Z" fill="white"/>
+            </svg>
+        </div>
+
+        <!-- ══ TESTIMONIOS ══ -->
+        <section id="testimonios" class="py-14 md:py-24 px-4 md:px-6" style="background:linear-gradient(135deg,#0c6780,#065f70 55%,#064e5e 100%)" aria-labelledby="titulo-testimonios">
+            <div class="max-w-7xl mx-auto text-center">
+                <span class="inline-block bg-white/20 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-4">Casos de éxito</span>
+                <h2 id="titulo-testimonios" class="font-headline text-2xl md:text-4xl font-black text-white mb-2">Lo que dicen nuestros clientes</h2>
+                <p class="text-white/70 mb-10 text-sm md:text-base">Más de 1,000 familias confían en Animalitos en Villavicencio.</p>
+
+                <div class="grid md:grid-cols-3 gap-5 mb-12" role="list" aria-label="Testimonios de clientes">
+                    <figure class="testimonio p-6 md:p-8 rounded-2xl text-left" role="listitem">
+                        <div class="stars text-base mb-3" aria-label="5 estrellas">★★★★★</div>
+                        <blockquote class="text-white/90 text-sm md:text-base mb-5 leading-relaxed italic">
+                            <p>"Llegué a las 2 de la mañana con mi gato muy enfermo y lo atendieron de inmediato. Su atención salvó su vida."</p>
+                        </blockquote>
+                        <figcaption class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full flex items-center justify-center font-black text-white text-sm flex-shrink-0" style="background:linear-gradient(135deg,#f97316,#ef4444)">MC</div>
+                            <div class="text-left">
+                                <p class="font-bold text-white text-sm">María C.</p>
+                                <p class="text-white/60 text-xs">Barrio El Centauros</p>
+                            </div>
+                        </figcaption>
+                    </figure>
+                    <figure class="testimonio p-6 md:p-8 rounded-2xl text-left border-t-4" style="border-top-color:#f39c12;" role="listitem">
+                        <div class="stars text-base mb-3" aria-label="5 estrellas">★★★★★</div>
+                        <blockquote class="text-white/90 text-sm md:text-base mb-5 leading-relaxed italic">
+                            <p>"Saber que hay una veterinaria de confianza abierta toda la noche en Villavicencio me da una tranquilidad enorme."</p>
+                        </blockquote>
+                        <figcaption class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full flex items-center justify-center font-black text-white text-sm flex-shrink-0" style="background:linear-gradient(135deg,#14b8a6,#0c6780)">CR</div>
+                            <div class="text-left">
+                                <p class="font-bold text-white text-sm">Carlos R.</p>
+                                <p class="text-white/60 text-xs">La Esperanza</p>
+                            </div>
+                        </figcaption>
+                    </figure>
+                    <figure class="testimonio p-6 md:p-8 rounded-2xl text-left" role="listitem">
+                        <div class="stars text-base mb-3" aria-label="5 estrellas">★★★★★</div>
+                        <blockquote class="text-white/90 text-sm md:text-base mb-5 leading-relaxed italic">
+                            <p>"El servicio nocturno y de fin de semana es excelente. Los doctores son muy humanos y profesionales."</p>
+                        </blockquote>
+                        <figcaption class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full flex items-center justify-center font-black text-white text-sm flex-shrink-0" style="background:linear-gradient(135deg,#a78bfa,#7c3aed)">EV</div>
+                            <div class="text-left">
+                                <p class="font-bold text-white text-sm">Elena V.</p>
+                                <p class="text-white/60 text-xs">Cerca a Unicentro</p>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <!-- Stats -->
+                <div class="grid grid-cols-3 gap-3 md:gap-6 max-w-2xl mx-auto">
+                    <div class="stat-card p-4 md:p-6 text-center">
+                        <p class="font-headline font-black text-2xl md:text-4xl text-white">+1K</p>
+                        <p class="text-white/70 text-xs md:text-sm mt-1">Familias atendidas</p>
+                    </div>
+                    <div class="stat-card p-4 md:p-6 text-center">
+                        <p class="font-headline font-black text-2xl md:text-4xl text-secondary">24/7</p>
+                        <p class="text-white/70 text-xs md:text-sm mt-1">Siempre abiertos</p>
+                    </div>
+                    <div class="stat-card p-4 md:p-6 text-center">
+                        <p class="font-headline font-black text-2xl md:text-4xl text-white">★ 4.6</p>
+                        <p class="text-white/70 text-xs md:text-sm mt-1">En Google</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Onda hacia sección clara -->
+        <div aria-hidden="true" style="margin-top:-2px; background:#f0f9ff;">
+            <svg viewBox="0 0 1440 56" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="display:block;height:56px;width:100%;">
+                <path d="M0,20 C360,56 1080,0 1440,36 L1440,0 L0,0 Z" fill="#064e5e"/>
+            </svg>
+        </div>
+
+        <!-- ══ UBICACIÓN ══ -->
+        <section id="ubicacion" class="py-14 md:py-24 px-4 md:px-6" style="background:#f0f9ff;" aria-labelledby="titulo-ubicacion">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-10">
+                    <span class="inline-block bg-blue-100 text-primary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-3">Encuéntranos</span>
+                    <h2 id="titulo-ubicacion" class="font-headline text-2xl md:text-4xl font-black text-slate-900">Disponibilidad Total</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 items-stretch rounded-2xl md:rounded-3xl overflow-hidden bg-white shadow-2xl border border-slate-100">
+                    <div class="p-6 md:p-12 flex flex-col justify-center gap-4">
+
+                        <div class="flex items-start gap-4 p-4 rounded-xl" style="background:linear-gradient(135deg,#fffbeb,#fef3c7)">
+                            <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#f59e0b,#f97316)">
+                                <span class="material-symbols-outlined text-white text-lg" aria-hidden="true">location_on</span>
+                            </div>
+                            <address class="not-italic">
+                                <p class="font-bold text-slate-900 text-sm">Calle 31 #16a-04, Barrio La Ceiba</p>
+                                <p class="text-slate-500 text-xs mt-0.5">Villavicencio, Meta, Colombia</p>
+                            </address>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-xl" style="background:linear-gradient(135deg,#fef2f2,#fee2e2)">
+                            <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#ef4444,#f97316)">
+                                <span class="material-symbols-outlined text-white text-lg" aria-hidden="true">schedule</span>
+                            </div>
+                            <div>
+                                <p class="font-bold text-red-600 text-sm">Horario Ininterrumpido</p>
+                                <p class="text-slate-700 font-bold text-sm">Lunes a Domingo — 24 Horas</p>
+                                <p class="text-slate-500 text-xs mt-0.5">Incluye festivos. Médicos de guardia siempre disponibles.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-xl" style="background:linear-gradient(135deg,#f0fdf4,#dcfce7)">
+                            <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#22c55e,#14b8a6)">
+                                <span class="material-symbols-outlined text-white text-lg" aria-hidden="true">phone</span>
+                            </div>
+                            <div>
+                                <p class="font-bold text-slate-900 text-sm">311 4998255</p>
+                                <p class="text-slate-500 text-xs mt-0.5">También por WhatsApp</p>
+                            </div>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/Calle+31+16a-04+La+Ceiba+Villavicencio+Meta+Colombia"
+                            target="_blank" rel="noopener noreferrer"
+                            class="btn-maps w-full text-white py-4 rounded-xl font-black flex items-center justify-center gap-2 text-sm"
+                            aria-label="Ver ruta a Clínica Animalitos en Google Maps (abre en nueva pestaña)">
+                            <span class="material-symbols-outlined text-sm" aria-hidden="true">map</span>
+                            Ver Ruta en Google Maps
+                        </a>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3978.6!2d-73.6267!3d4.1333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sCalle+31+%2316a-04%2C+La+Ceiba%2C+Villavicencio%2C+Meta!5e0!3m2!1ses!2sco!4v1716000000000!5m2!1ses!2sco"
+                            width="100%" height="100%"
+                            style="border:0;display:block;"
+                            allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Mapa de Clínica Veterinaria Animalitos — Calle 31 #16a-04, La Ceiba, Villavicencio, Meta"
+                            aria-label="Mapa interactivo de Google Maps con la ubicación de la clínica">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ══ FOOTER ══ -->
+    <footer class="py-10 border-t border-slate-200 bg-white" role="contentinfo">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:flex-row justify-between items-center gap-5">
+            <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg flex items-center justify-center" style="background:linear-gradient(135deg,#0c6780,#14b8a6)">
+                    <span class="material-symbols-outlined text-white text-base" aria-hidden="true">pets</span>
+                </div>
+                <span class="font-headline font-black text-base text-slate-900">Animalitos 24h</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-5 text-xs font-bold text-slate-500">
+                <a href="#servicios"   class="hover:text-primary transition-colors">Servicios</a>
+                <a href="#testimonios" class="hover:text-primary transition-colors">Clientes</a>
+                <a href="#ubicacion"   class="hover:text-primary transition-colors">Ubicación</a>
+                <button onclick="contactarWhatsApp('General')" class="hover:text-primary transition-colors">WhatsApp</button>
+            </div>
+            <p class="text-xs text-slate-400 text-center">© 2026 <span class="font-bold">Local Web Agencia</span>. Propuesta comercial exclusiva.</p>
+        </div>
+    </footer>
+
+    <!-- ══ JAVASCRIPT ══ -->
+    <script>
+        function contactarWhatsApp(tipo) {
+            const telefono = "573114998255";
+            let mensaje = "";
+            switch (tipo) {
+                case 'Urgencia':
+                    mensaje = "🚨 ¡URGENCIA VETERINARIA! Necesito atención médica de inmediato. ¿Me pueden confirmar disponibilidad del médico de turno?";
+                    break;
+                case 'Cita':
+                    mensaje = "Hola, me gustaría agendar una consulta médica programada para mi mascota.";
+                    break;
+                default:
+                    mensaje = "Hola Veterinaria Animalitos, vi su página web 24 horas y necesito información sobre sus servicios.";
+            }
+            window.open(`https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`, '_blank');
+        }
+
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            const isOpen = mobileMenu.classList.toggle('open');
+            menuToggle.classList.toggle('active', isOpen);
+            menuToggle.setAttribute('aria-expanded', isOpen);
+            menuToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú de navegación');
+        });
+
+        function cerrarMenu() {
+            mobileMenu.classList.remove('open');
+            menuToggle.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menú de navegación');
+        }
+
+        document.addEventListener('click', e => {
+            if (!menuToggle.contains(e.target) && !mobileMenu.contains(e.target)) cerrarMenu();
+        });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrarMenu(); });
+
+        window.addEventListener('scroll', () => {
+            document.getElementById('navbar').classList.toggle('nav-scrolled', window.scrollY > 20);
+        });
+    </script>
+</body>
+</html>
